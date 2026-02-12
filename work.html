@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work · Kriti Bapnad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body class="page">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">Kriti Bapnad</a>
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="passions.html">Passions</a></li>
+          <li><a href="find-me.html">Find me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-intro">
+      <div class="container">
+        <h1>Work</h1>
+        <p>Education, experience, skills, projects, and resume—all in one place.</p>
+      </div>
+    </section>
+
+    <section class="section-accordion">
+      <div class="container">
+        <div class="accordion">
+          <div class="accordion-item" id="education">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-education" id="trigger-education">Education</button>
+            <div class="accordion-panel" id="panel-education" role="region" aria-labelledby="trigger-education">
+              <div class="accordion-panel-inner">
+                <p>Add your degrees, courses, certifications, and learning journey here.</p>
+                <ul>
+                  <li>Degree / Institution (year)</li>
+                  <li>Certification or course (year)</li>
+                  <li>Ongoing learning (e.g. Trailhead, Coursera)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" id="work">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-work" id="trigger-work">Work</button>
+            <div class="accordion-panel" id="panel-work" role="region" aria-labelledby="trigger-work">
+              <div class="accordion-panel-inner">
+                <p>Your professional experience—roles, companies, and key highlights.</p>
+                <ul>
+                  <li><strong>Role</strong> · Company (dates) — Short description.</li>
+                  <li><strong>Role</strong> · Company (dates) — Short description.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" id="skills">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-skills" id="trigger-skills">Skills</button>
+            <div class="accordion-panel" id="panel-skills" role="region" aria-labelledby="trigger-skills">
+              <div class="accordion-panel-inner">
+                <p>Technologies and areas you work in. Replace with your own.</p>
+                <div class="skills-tags">
+                  <span class="skill-tag">JavaScript</span>
+                  <span class="skill-tag">React</span>
+                  <span class="skill-tag">HTML & CSS</span>
+                  <span class="skill-tag">Python</span>
+                  <span class="skill-tag">Git</span>
+                  <span class="skill-tag">Salesforce</span>
+                  <span class="skill-tag">Data</span>
+                  <span class="skill-tag">Communication</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" id="projects">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-projects" id="trigger-projects">Projects</button>
+            <div class="accordion-panel" id="panel-projects" role="region" aria-labelledby="trigger-projects">
+              <div class="accordion-panel-inner">
+                <p>Side projects, open source, or portfolio pieces.</p>
+                <div class="project-list">
+                  <article class="project-card">
+                    <h4>Project name</h4>
+                    <p>Short description of what it does and why you built it.</p>
+                    <div class="skills-tags">
+                      <span class="skill-tag">Tech 1</span>
+                      <span class="skill-tag">Tech 2</span>
+                    </div>
+                    <p style="margin-top: 0.75rem;"><a href="#">View project</a></p>
+                  </article>
+                  <article class="project-card">
+                    <h4>Another project</h4>
+                    <p>Brief description and link to live site or repo.</p>
+                    <div class="skills-tags">
+                      <span class="skill-tag">Tool A</span>
+                      <span class="skill-tag">Tool B</span>
+                    </div>
+                    <p style="margin-top: 0.75rem;"><a href="#">View project</a></p>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" id="resume">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-resume" id="trigger-resume">Resume</button>
+            <div class="accordion-panel" id="panel-resume" role="region" aria-labelledby="trigger-resume">
+              <div class="accordion-panel-inner">
+                <p>Full resume content or a link to your PDF. Replace this with your actual resume or embed a PDF.</p>
+                <p><a href="#">Download resume (PDF)</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Kriti Bapnad. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script/main.js"></script>
+</body>
+</html>

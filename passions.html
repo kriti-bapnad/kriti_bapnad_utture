@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Passions · Kriti Bapnad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body class="page">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">Kriti Bapnad</a>
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="passions.html">Passions</a></li>
+          <li><a href="find-me.html">Find me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-intro">
+      <div class="container">
+        <h1>Passions</h1>
+        <p>Community, speaking, food, and more—what drives me beyond work.</p>
+      </div>
+    </section>
+
+    <section class="section-accordion">
+      <div class="container">
+        <div class="accordion">
+          <div class="accordion-item" id="community">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-community" id="trigger-community">Community</button>
+            <div class="accordion-panel" id="panel-community" role="region" aria-labelledby="trigger-community">
+              <div class="accordion-panel-inner">
+                <p>I'm passionate about giving back to my community. Add your volunteer work, causes, and how you contribute here.</p>
+                <p>Optional: link to a blog post, org, or social. <a href="find-me.html">Find me</a> to get in touch about collaborations.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" id="public-speaking">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-speaking" id="trigger-speaking">Public speaking</button>
+            <div class="accordion-panel" id="panel-speaking" role="region" aria-labelledby="trigger-speaking">
+              <div class="accordion-panel-inner">
+                <p>Talks, panels, workshops, and events. Replace with your own speaking experience and topics.</p>
+                <ul>
+                  <li>Talk title · Event (year)</li>
+                  <li>Panel or workshop · Event (year)</li>
+                </ul>
+                <p><a href="find-me.html">Get in touch</a> if you'd like me to speak at your event.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" id="foodie">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-foodie" id="trigger-foodie">Foodie</button>
+            <div class="accordion-panel" id="panel-foodie" role="region" aria-labelledby="trigger-foodie">
+              <div class="accordion-panel-inner">
+                <p>Check out my food portfolio—recipes, reviews, or food content. Add links to your Instagram, blog, or YouTube here.</p>
+                <p><a href="find-me.html">Find me</a> for social links and food content.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Kriti Bapnad. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script/main.js"></script>
+</body>
+</html>
