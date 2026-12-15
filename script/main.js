@@ -23,13 +23,17 @@
   });
 
   // If page loaded with hash (e.g. work.html#education), open that accordion
-  var hash = window.location.hash.slice(1);
-  if (hash) {
-    var target = document.getElementById(hash);
-    if (target && target.classList.contains('accordion-item')) {
-      target.classList.add('is-open');
-      var btn = target.querySelector('.accordion-trigger');
-      if (btn) btn.setAttribute('aria-expanded', 'true');
+  function openLinkedPanel() {
+    var hash = window.location.hash.slice(1);
+    if (hash) {
+      var target = document.getElementById(hash);
+      if (target && target.classList.contains('accordion-item')) {
+        target.classList.add('is-open');
+        var btn = target.querySelector('.accordion-trigger');
+        if (btn) btn.setAttribute('aria-expanded', 'true');
+      }
     }
   }
+  window.addEventListener('hashchange', openLinkedPanel);
+  openLinkedPanel();
 })();

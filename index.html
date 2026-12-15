@@ -16,7 +16,7 @@
       <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
       <nav>
         <ul class="nav-list">
-          <li><a href="index.html">Home</a></li>
+          <li><a aria-current="page" href="index.html">Home</a></li>
           <li><a href="work.html">Work</a></li>
           <li><a href="passions.html">Passions</a></li>
           <li><a href="find-me.html">Find me</a></li>
@@ -26,54 +26,46 @@
   </header>
 
   <main class="main">
-    <section class="hero">
-      <div class="container">
-        <h1 class="hero-title">Hi, I'm Kriti</h1>
+    <section class="hero container">
+      <div>
+        <h1>Hi, I’m <em>Kriti</em></h1>
         <p class="hero-tagline">Building, learning, and giving back.</p>
-        <p class="intro">I'm a tech professional who loves to learn, create, and contribute to my community. Explore the links below to see what I'm up to.</p>
+        <p class="intro">I work in tech. Outside work, you’ll find me speaking at community events or planning my next meal.</p>
+        <a class="button" href="work.html">Explore my work &nbsp; ↗</a>
       </div>
+      <figure>
+        <div class="portrait"><img src="assets/event-22.jpg" alt="Kriti speaking at the BITSync 2025 podium"></div>
+        <figcaption>BITSync 2025</figcaption>
+      </figure>
     </section>
-
-    <section class="things-section">
-      <div class="container">
-        <h2>Things to See</h2>
-        <div class="things-grid">
-          <a href="work.html" class="thing-card">
-            <div class="thing-card-image">Tech & career</div>
-            <div class="thing-card-body">
-              <h3 class="thing-card-title">Follow Kriti's Tech career</h3>
-              <span class="thing-card-cta">What a smart cookie!</span>
-            </div>
+    <section class="things-section container">
+      <h2>Things to see</h2>
+      <div class="things-grid">
+          <a href="work.html#work" class="thing-card">
+            <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M7 33V12H41V33M3 33H45L41 39H7Z M20 18L15 23L20 28M28 18L33 23L28 28"/></svg>
+            <h3>Tech career</h3>
+            <span>My work in tech</span>
           </a>
           <a href="work.html#education" class="thing-card">
-            <div class="thing-card-image">Learning</div>
-            <div class="thing-card-body">
-              <h3 class="thing-card-title">Kriti's constantly learning</h3>
-              <span class="thing-card-cta">Never stop growing</span>
-            </div>
+            <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M24 15Q14 9 4 12V36Q14 33 24 39Q34 33 44 36V12Q34 9 24 15V39M10 19L18 21M10 25L18 27"/></svg>
+            <h3>Learning</h3>
+            <span>What I’m studying</span>
           </a>
           <a href="passions.html#foodie" class="thing-card">
-            <div class="thing-card-image">Food</div>
-            <div class="thing-card-body">
-              <h3 class="thing-card-title">Check out Kriti's food portfolio</h3>
-              <span class="thing-card-cta">Let's taco 'bout it!</span>
-            </div>
+            <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M5 24H43Q40 41 24 41T5 24ZM16 44H32M11 18Q15 15 11 11M20 18Q24 15 20 11M29 24L37 4M34 24L45 7"/></svg>
+            <h3>Food</h3>
+            <span>Around my table</span>
           </a>
           <a href="passions.html#community" class="thing-card">
-            <div class="thing-card-image">Community</div>
-            <div class="thing-card-body">
-              <h3 class="thing-card-title">Kriti is passionate about giving back to her community</h3>
-              <span class="thing-card-cta">You grow, girl!</span>
-            </div>
+            <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M24 40C-15 15 13 0 24 16C35 0 63 15 24 40ZM16 24H21L24 20L27 28L30 24H34"/></svg>
+            <h3>Community</h3>
+            <span>Giving back</span>
           </a>
           <a href="find-me.html" class="thing-card">
-            <div class="thing-card-image">Connect</div>
-            <div class="thing-card-body">
-              <h3 class="thing-card-title">Find Kriti</h3>
-              <span class="thing-card-cta">Say hello</span>
-            </div>
+            <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M4 10H44V38H4ZM4 11L24 27L44 11M4 38L17 22M44 38L31 22"/></svg>
+            <h3>Find me</h3>
+            <span>Let’s connect</span>
           </a>
-        </div>
       </div>
     </section>
   </main>
