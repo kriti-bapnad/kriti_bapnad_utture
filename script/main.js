@@ -38,25 +38,66 @@
   openLinkedPanel();
 })();
 
+
 (function () {
   const hero = document.querySelector('.hero');
   if (!hero) return;
+
+  // Draw two mirrored fans of curves around the text.
+  const waves = hero.querySelector('.waves');
+  for (let i = 0; i < 52; i++) {
+    const t = i / 51;
+    const curve = 'M-10 ' + (60 + 330*t) + ' C' + (360 + 320*t) +
+      ' ' + (200 - 520*t) + ' ' + (110 - 500*t) + ' ' + (450 + 180*t) +
+      ' ' + (690 - 480*t) + ' 620';
+    for (const transform of ['', 'rotate(180 720 300)']) {
+      const path = document.createElementNS(waves.namespaceURI, 'path');
+      path.setAttribute('d', curve);
+      path.setAttribute('transform', transform);
+      waves.append(path);
+    }
+  }
+
   const slides = hero.querySelectorAll('.slide');
-  const controls = hero.querySelectorAll('.slide-controls button');
+  const buttons = hero.querySelectorAll('[aria-pressed]');
+  const playback = hero.querySelector('.playback');
+  let current = 0;
+  let timer;
   function show(index) {
+    current = (index + slides.length) % slides.length;
+    hero.dataset.slide = current;
     slides.forEach((slide, i) => {
-      slide.hidden = i !== index;
-      controls[i].setAttribute('aria-pressed', String(i === index));
+      slide.hidden = i !== current;
+      buttons[i].setAttribute('aria-pressed', String(i === current));
     });
   }
-  controls.forEach((button, i) => {
-    button.addEventListener('click', () => show(i));
+  function rotate(enabled) {
+    clearInterval(timer);
+    timer = enabled ? setInterval(() => show(current + 1), 8500) : null;
+    playback.textContent = enabled ? 'Ⅱ' : '▶';
+    playback.setAttribute('aria-label', enabled ? 'Pause slideshow' : 'Play slideshow');
+    hero.querySelector('.slides').setAttribute('aria-live', enabled ? 'off' : 'polite');
+  }
+  buttons.forEach((button, i) => {
+    button.addEventListener('click', () => {rotate(false); show(i);});
     button.addEventListener('keydown', event => {
-      if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
-      const step = event.key === 'ArrowRight' ? 1 : -1;
-      const next = (i + step + controls.length) % controls.length;
-      show(next);
-      controls[next].focus();
+      if (!['ArrowLeft','ArrowRight'].includes(event.key)) return;
+      rotate(false);
+      show(i + (event.key === 'ArrowRight' ? 1 : -1));
+      buttons[current].focus();
     });
   });
+  playback.addEventListener('click', () => rotate(!timer));
+  hero.addEventListener('focusin', e => {if (e.target !== playback) rotate(false);});
+  let start;
+  hero.addEventListener('touchstart', e => {start = e.touches[0];}, {passive:true});
+  hero.addEventListener('touchend', e => {
+    const end = e.changedTouches[0];
+    const dx = end.clientX - start.clientX;
+    if (Math.abs(dx) > Math.max(48, Math.abs(end.clientY - start.clientY))) {
+      rotate(false);
+      show(current + (dx < 0 ? 1 : -1));
+    }
+  });
+  rotate(!matchMedia('(prefers-reduced-motion: reduce)').matches);
 })();

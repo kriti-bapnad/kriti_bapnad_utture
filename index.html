@@ -27,77 +27,73 @@
 
   <main class="main">
     <section class="hero" aria-label="Highlights" aria-roledescription="carousel">
-      <div aria-live="polite">
+      <svg class="waves" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="slides" aria-live="off">
         <article class="slide">
-          <img src="assets/connect.jpg" alt="">
-          <div>
-            <h2>My career in tech</h2>
-            <p>I’m Kriti, a Lead Forward Deployed Engineer at Salesforce.</p>
-            <a class="button" href="https://www.linkedin.com/in/kriti-rajesh/">View my LinkedIn ↗</a>
-          </div>
+          <div class="eyebrow">Data &amp; AI</div>
+          <h2>Woman in <em>tech</em></h2>
+          <p>I’m Kriti, a Lead Forward Deployed Engineer at Salesforce. I help enterprise teams put data and AI to work.</p>
+          <a class="button" href="https://www.linkedin.com/in/kriti-rajesh/">View LinkedIn <span aria-hidden="true">↗</span></a>
         </article>
         <article class="slide" hidden>
-          <img src="assets/food.jpg" alt="">
-          <div>
-            <h2>Eats with Koo</h2>
-            <p>I keep track of the restaurants I love and the places I want to try next on Beli.</p>
-            <a class="button" href="https://beliapp.co/profile/eatswithkoo">See my Beli rankings ↗</a>
-          </div>
+          <div class="eyebrow">Food &amp; travel</div>
+          <h2>Eats with <em>Koo</em></h2>
+          <p>Where would you take a friend for dinner? I keep my favorite restaurants and my next stops on Beli.</p>
+          <a class="button" href="https://beliapp.co/profile/eatswithkoo">See my Beli rankings <span aria-hidden="true">↗</span></a>
         </article>
         <article class="slide" hidden>
-          <img src="assets/event-2.jpg" alt="">
-          <div>
-            <h2>My community</h2>
-            <p>I joined fellow BITS Pilani alumni on stage at BITSync 2025 in Silicon Valley.</p>
-            <a class="button" href="passions.html#community">Explore BITSync ↗</a>
-          </div>
+          <div class="eyebrow">BITSAA Silicon Valley</div>
+          <h2>Building <em>community</em></h2>
+          <p>I helped bring BITS Pilani alumni together for BITSync 2025, from planning the event to speaking on stage.</p>
+          <a class="button" href="passions.html#community">Explore BITSync <span aria-hidden="true">↗</span></a>
         </article>
       </div>
       <div class="slide-controls">
         <button aria-pressed="true">Career</button>
         <button aria-pressed="false">Food</button>
         <button aria-pressed="false">Community</button>
+        <button class="playback" aria-label="Pause slideshow">Ⅱ</button>
+      </div>
+    </section>
+    <section class="about">
+      <div class="container">
+        <div>
+          <div class="eyebrow">San Francisco Bay Area</div>
+          <h1>Hi, I’m Kriti.</h1>
+        </div>
+        <div>
+          <p>My path to Salesforce started in data engineering at Fractal and took me through AI pilots at Aisera. Today I work with customers, product teams, and engineers to turn business problems into working software.</p>
+          <p>Outside work, I bring people together through the BITS alumni community and a running list of places to eat.</p>
+        </div>
       </div>
     </section>
     <section class="things-section container" id="explore">
-      <h1>Hi, I’m Kriti</h1>
-      <p class="hero-tagline">Building, learning, and giving back.</p>
       <h2>Things to See</h2>
       <div class="things-grid">
         <a class="thing-card" href="work.html#work">
-          <img class="thing-card-image" src="assets/tech.jpg" alt="">
-          <div class="thing-card-body">
-            <h3 class="thing-card-title">My career in tech</h3>
-            <span class="thing-card-cta">Explore my work</span>
-          </div>
-        </a>
-        <a class="thing-card" href="passions.html#foodie">
-          <img class="thing-card-image" src="assets/food.jpg" alt="">
-          <div class="thing-card-body">
-            <h3 class="thing-card-title">My restaurant picks</h3>
-            <span class="thing-card-cta">Let&rsquo;s talk food</span>
-          </div>
-        </a>
-        <a class="thing-card" href="passions.html#community">
-          <img class="thing-card-image" src="assets/event-2.jpg" alt="">
-          <div class="thing-card-body">
-            <h3 class="thing-card-title">Giving back</h3>
-            <span class="thing-card-cta">Meet my community</span>
-          </div>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 5h24v21H8z M3 30h34M17 11l-5 5 5 5m6-10 5 5-5 5"/></svg>
+          <h3>My career in tech</h3>
+          <span>Explore my work →</span>
         </a>
         <a class="thing-card" href="work.html#education">
-          <img class="thing-card-image" src="assets/learning.jpg" alt="">
-          <div class="thing-card-body">
-            <h3 class="thing-card-title">What I&rsquo;m learning</h3>
-            <span class="thing-card-cta">Open my notebook</span>
-          </div>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 10Q12 5 3 7v23q9-2 17 3 8-5 17-3V7Q28 5 20 10v23"/></svg>
+          <h3>What I’m learning</h3>
+          <span>View education →</span>
+        </a>
+        <a class="thing-card" href="passions.html#foodie">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 18h34q-3 14-17 14T3 18M13 35h14M13 13q4-3 0-8m8 8q4-3 0-8m6 13L36 3"/></svg>
+          <h3>My restaurant picks</h3>
+          <span>Let’s talk food →</span>
+        </a>
+        <a class="thing-card" href="passions.html#community">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34C-13 13 11-2 20 12 29-2 53 13 20 34ZM11 20h5l3-5 4 10 3-5h3"/></svg>
+          <h3>Giving back</h3>
+          <span>Meet my community →</span>
         </a>
         <a class="thing-card" href="find-me.html">
-          <img class="thing-card-image" src="assets/event-22.jpg" alt="">
-          <div class="thing-card-body">
-            <h3 class="thing-card-title">Find me</h3>
-            <span class="thing-card-cta">Say hello</span>
-          </div>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 8h34v24H3zM3 9l17 14L37 9M4 31l11-12m21 12L25 19"/></svg>
+          <h3>Find me</h3>
+          <span>Say hello →</span>
         </a>
       </div>
     </section>
@@ -105,6 +101,7 @@
 
   <footer class="site-footer">
     <div class="container">
+      <div class="social"><a href="https://www.linkedin.com/in/kriti-rajesh/">LinkedIn</a><a href="https://github.com/kriti-bapnad">GitHub</a><a href="https://beliapp.co/profile/eatswithkoo">Beli</a></div>
       <p>© 2026 Kriti Bapnad. All rights reserved.</p>
     </div>
   </footer>
