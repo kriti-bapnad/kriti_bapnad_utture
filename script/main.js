@@ -37,3 +37,26 @@
   window.addEventListener('hashchange', openLinkedPanel);
   openLinkedPanel();
 })();
+
+(function () {
+  const hero = document.querySelector('.hero');
+  if (!hero) return;
+  const slides = hero.querySelectorAll('.slide');
+  const controls = hero.querySelectorAll('.slide-controls button');
+  function show(index) {
+    slides.forEach((slide, i) => {
+      slide.hidden = i !== index;
+      controls[i].setAttribute('aria-pressed', String(i === index));
+    });
+  }
+  controls.forEach((button, i) => {
+    button.addEventListener('click', () => show(i));
+    button.addEventListener('keydown', event => {
+      if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+      const step = event.key === 'ArrowRight' ? 1 : -1;
+      const next = (i + step + controls.length) % controls.length;
+      show(next);
+      controls[next].focus();
+    });
+  });
+})();
