@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="styles/main.css">
 </head>
 <body class="page">
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
       <a href="index.html" class="site-logo">Kriti Bapnad</a>
@@ -25,64 +26,97 @@
     </div>
   </header>
 
-  <main class="main">
-    <section class="page-intro">
-      <div class="container">
-        <h1>Work</h1>
-        <p>My work in technology and what I’m learning along the way.</p>
+  <main class="main" id="main">
+    <header class="work-intro">
+      <h1>Work</h1>
+      <p>I’m a Lead Forward Deployed Engineer at Salesforce. I work with customers, engineers, and product teams to build and test AI applications on enterprise data.</p>
+      <div id="resume">
+        <a class="button" href="https://www.linkedin.com/in/kriti-rajesh/">View LinkedIn ↗</a>
+        <button type="button" class="print">Print / Save PDF</button>
       </div>
-    </section>
-
-    <section class="section-accordion">
-      <div class="container">
-        <div class="accordion">
-          <div class="accordion-item" id="education">
-            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-education" id="trigger-education">Education</button>
-            <div class="accordion-panel" id="panel-education" role="region" aria-labelledby="trigger-education">
-              <div class="accordion-panel-inner">
-                <h3>Georgia Institute of Technology</h3><p>MS · Computational Data Analytics</p><h3>BITS Pilani, Hyderabad Campus</h3><p>BE · Electrical and Electronics Engineering</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item" id="work">
-            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-work" id="trigger-work">Work</button>
-            <div class="accordion-panel" id="panel-work" role="region" aria-labelledby="trigger-work">
-              <div class="accordion-panel-inner">
-                <h3>Salesforce · 2025–present</h3><p>Lead Forward Deployed Engineer, GTM · July 2026–present</p><p>As a Lead Solution Engineer, I helped customers evaluate and adopt Agentforce and Data 360.</p><h3>Aisera · 2022–2025</h3><p>I joined as the third solutions hire and went on to lead proofs of concept and pilots for enterprise AI customers.</p><h3>Fractal · 2020–2022</h3><p>As a data engineering consultant, I built analytics platforms for Fortune 500 companies.</p><h3>Internships · 2019</h3><p>Samsung Electronics and US Technology Global, Infinity Labs.</p><a class="button" href="https://www.linkedin.com/in/kriti-rajesh/">View LinkedIn <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item" id="skills">
-            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-skills" id="trigger-skills">Skills</button>
-            <div class="accordion-panel" id="panel-skills" role="region" aria-labelledby="trigger-skills">
-              <div class="accordion-panel-inner">
-                <h3>Data engineering</h3><p>Snowflake, Databricks, Azure Data Factory, PySpark, Hadoop and SQL databases.</p><h3>Applied AI</h3><p>Agentforce, Data 360, large language models, intent classification and enterprise pilots.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item" id="projects">
-            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-projects" id="trigger-projects">Projects</button>
-            <div class="accordion-panel" id="panel-projects" role="region" aria-labelledby="trigger-projects">
-              <div class="accordion-panel-inner">
-                <h3>Support ticket classification · Aisera</h3><p>I analyzed one million unresolved tickets to improve how the model identified customer intent.</p><h3>Marketing analytics · Fractal</h3><p>I built a platform that tracked more than 70 metrics across 43 countries and over 190 strategic accounts.</p><a class="button" href="https://github.com/kriti-bapnad/kriti_bapnad_utture">Explore this site’s code <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item" id="resume">
-            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-resume" id="trigger-resume">Resume</button>
-            <div class="accordion-panel" id="panel-resume" role="region" aria-labelledby="trigger-resume">
-              <div class="accordion-panel-inner">
-                <p>My LinkedIn profile includes my career history, education, and certifications.</p><a class="button" href="https://www.linkedin.com/in/kriti-rajesh/">View professional profile <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </div>
+    </header>
+    <nav class="jump" aria-label="Work sections">
+      <a href="#work">Experience</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#skills">Skills</a>
+    </nav>
+    <div class="resume">
+      <section id="work">
+        <h2>Professional experience</h2>
+        <article>
+          <h3>Salesforce</h3>
+          <h4>Lead Forward Deployed Engineer, GTM <span>Jul 2026 – present</span></h4>
+          <p>I work directly with enterprise customers to understand their workflows, identify where AI can help, and turn those requirements into applications built around their data.</p>
+          <h4>Lead Solution Engineer <span>Jul 2025 – Jul 2026</span></h4>
+          <p>I helped customers evaluate Agentforce and Data 360 before purchase and worked with them after the sale to get both products running.</p>
+        </article>
+        <article>
+          <h3>Aisera</h3>
+          <h4>Lead Solution Engineer <span>Aug 2024 – 2025</span></h4>
+          <p>I led the team responsible for proofs of concept and pilots, helping customers test AI solutions against their own use cases.</p>
+          <h4>Solution Engineer <span>May 2023 – Aug 2024</span></h4>
+          <p>I supported customers before and after purchase and brought their feedback to the product team to guide improvements and new product lines.</p>
+          <h4>Sales Engineer <span>2022 – May 2023</span></h4>
+          <p>As the third solutions hire, I worked with data science and product teams on applications using large language models. I analyzed one million unresolved support tickets to improve how models classified customer intent.</p>
+        </article>
+        <article>
+          <h3>Fractal</h3>
+          <h4>Data Engineer, Consultant <span>Jul 2020 – Jun 2022</span></h4>
+          <p>I built a platform that tracked more than 70 marketing and customer satisfaction metrics across 43 countries and over 190 strategic accounts. I used Azure Data Factory and Databricks to combine and clean data from multiple sources.</p>
+          <p>I also tested how ad imagery affected click-through rates across more than 20 product categories.</p>
+        </article>
+        <article>
+          <h3>Earlier experience</h3>
+          <h4>R&amp;D Intern, US Technology Global, Infinity Labs <span>Aug – Dec 2019</span></h4>
+          <h4>Software Engineer Intern, Samsung Electronics <span>May – Jul 2019</span></h4>
+        </article>
+      </section>
+      <section id="projects">
+        <h2>Selected projects</h2>
+        <div class="project-grid">
+          <article>
+            <h3>Steering prediction</h3>
+            <p>A convolutional network that predicts steering from driving images. The repository includes data preparation, training scripts, and a playback demo.</p>
+            <a href="https://github.com/kriti-bapnad/CNN" aria-label="View Steering prediction on GitHub">View on GitHub ↗</a>
+          </article>
+          <article>
+            <h3>Machine learning from scratch</h3>
+            <p>Python implementations of regression, gradient descent, and neural networks, including a multichannel convolutional autoencoder paired with a support vector machine.</p>
+            <a href="https://github.com/kriti-bapnad/ML-and-Neural-Networks" aria-label="View Machine learning from scratch on GitHub">View on GitHub ↗</a>
+          </article>
+          <article>
+            <h3>Voice bot</h3>
+            <p>A Python voice assistant with separate modules for processing input, managing a conversation, and generating responses.</p>
+            <a href="https://github.com/kriti-bapnad/Voice_Bot_Project" aria-label="View Voice bot on GitHub">View on GitHub ↗</a>
+          </article>
+          <article>
+            <h3>Private data verification</h3>
+            <p>A mobile prototype for verifying a claim without sharing the underlying data. It includes a React Native demo, a verifier app, and a range proof diagram.</p>
+            <a href="https://github.com/kriti-bapnad/ZeroKnowledgeProof-MobileApp" aria-label="View Private data verification on GitHub">View on GitHub ↗</a>
+          </article>
         </div>
-      </div>
-    </section>
+      </section>
+      <section id="publications">
+        <h2>Publications</h2>
+        <article>
+          <h3><a href="https://doi.org/10.1109/INDICON47234.2019.9030307">A Convolutional Neural Network Approach Towards Self-Driving Cars ↗</a></h3>
+          <p>Akhil Agnihotri, Prathamesh Saraf, and <strong>Kriti Rajesh Bapnad</strong></p>
+          <p>2019 IEEE 16th India Council International Conference (INDICON), pp. 1–4.</p>
+        </article>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <article><h3>Georgia Institute of Technology</h3><p>Master of Science in Computational Data Analytics</p></article>
+        <article><h3>BITS Pilani, Hyderabad Campus</h3><p>Bachelor of Engineering in Electrical and Electronics Engineering</p></article>
+      </section>
+      <section id="skills">
+        <h2>Skills</h2>
+        <article>
+          <h4>Data engineering</h4><p>Snowflake, Databricks, Azure Data Factory, PySpark, Hadoop, Redshift, and MariaDB</p>
+          <h4>Applied AI</h4><p>Agentforce, Data 360, large language models, neural networks, and intent classification</p>
+          <h4>Customer engineering</h4><p>Technical discovery, proofs of concept, pilot design, and customer onboarding</p>
+        </article>
+      </section>
+    </div>
+
   </main>
 
   <footer class="site-footer">

@@ -101,3 +101,5 @@
   });
   rotate(!matchMedia('(prefers-reduced-motion: reduce)').matches);
 })();
+
+document.querySelector('.print')?.addEventListener('click', () => window.print());
