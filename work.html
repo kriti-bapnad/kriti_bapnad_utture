@@ -7,9 +7,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/main.css?v=resume2">
 </head>
-<body class="page">
+<body class="page work-page">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
@@ -39,8 +39,8 @@
       <a href="#work">Experience</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#skills">Skills</a>
     </nav>
     <div class="resume">
-      <section id="work">
-        <h2>Professional experience</h2>
+      <details id="work" open>
+        <summary><h2>Professional experience</h2></summary>
         <article>
           <h3>Salesforce</h3>
           <h4>Lead Forward Deployed Engineer, GTM <span>Jul 2026 – present</span></h4>
@@ -68,9 +68,9 @@
           <h4>R&amp;D Intern, US Technology Global, Infinity Labs <span>Aug – Dec 2019</span></h4>
           <h4>Software Engineer Intern, Samsung Electronics <span>May – Jul 2019</span></h4>
         </article>
-      </section>
-      <section id="projects">
-        <h2>Selected projects</h2>
+      </details>
+      <details id="projects">
+        <summary><h2>Selected projects</h2></summary>
         <div class="project-grid">
           <article>
             <h3>Steering prediction</h3>
@@ -93,28 +93,28 @@
             <a href="https://github.com/kriti-bapnad/ZeroKnowledgeProof-MobileApp" aria-label="View Private data verification on GitHub">View on GitHub ↗</a>
           </article>
         </div>
-      </section>
-      <section id="publications">
-        <h2>Publications</h2>
+      </details>
+      <details id="publications">
+        <summary><h2>Publications</h2></summary>
         <article>
           <h3><a href="https://doi.org/10.1109/INDICON47234.2019.9030307">A Convolutional Neural Network Approach Towards Self-Driving Cars ↗</a></h3>
           <p>Akhil Agnihotri, Prathamesh Saraf, and <strong>Kriti Rajesh Bapnad</strong></p>
           <p>2019 IEEE 16th India Council International Conference (INDICON), pp. 1–4.</p>
         </article>
-      </section>
-      <section id="education">
-        <h2>Education</h2>
+      </details>
+      <details id="education">
+        <summary><h2>Education</h2></summary>
         <article><h3>Georgia Institute of Technology</h3><p>Master of Science in Computational Data Analytics</p></article>
         <article><h3>BITS Pilani, Hyderabad Campus</h3><p>Bachelor of Engineering in Electrical and Electronics Engineering</p></article>
-      </section>
-      <section id="skills">
-        <h2>Skills</h2>
+      </details>
+      <details id="skills">
+        <summary><h2>Skills</h2></summary>
         <article>
           <h4>Data engineering</h4><p>Snowflake, Databricks, Azure Data Factory, PySpark, Hadoop, Redshift, and MariaDB</p>
           <h4>Applied AI</h4><p>Agentforce, Data 360, large language models, neural networks, and intent classification</p>
           <h4>Customer engineering</h4><p>Technical discovery, proofs of concept, pilot design, and customer onboarding</p>
         </article>
-      </section>
+      </details>
     </div>
 
   </main>
@@ -126,6 +126,6 @@
     </div>
   </footer>
 
-  <script src="script/main.js"></script>
+  <script src="script/main.js?v=resume2"></script>
 </body>
 </html>

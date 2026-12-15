@@ -103,3 +103,59 @@
 })();
 
 document.querySelector('.print')?.addEventListener('click', () => window.print());
+
+(function () {
+  const nav = document.querySelector('.jump');
+  if (!nav) return;
+  const header = document.querySelector('.site-header');
+  const links = Array.from(nav.querySelectorAll('a'));
+  const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+
+  function measure() {
+    const style = document.documentElement.style;
+    style.setProperty('--header-height', header.offsetHeight + 'px');
+    style.setProperty('--jump-height', (getComputedStyle(nav).position === 'sticky' ? nav.offsetHeight : 0) + 'px');
+  }
+  measure();
+  const observer = new ResizeObserver(measure);
+  observer.observe(header);
+  observer.observe(nav);
+
+  function highlight(section) {
+    links.forEach((link, i) => {
+      if (sections[i] === section) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+
+  function reveal(hash) {
+    const section = sections.find(item => '#' + item.id === hash);
+    if (!section) return;
+    section.open = true;
+    highlight(section);
+    section.querySelector('summary').focus({preventScroll:true});
+    section.scrollIntoView({block:'start'});
+  }
+  links.forEach(link => link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    reveal(link.hash);
+  }));
+  sections.forEach(section => section.addEventListener('toggle', () => {
+    if (section.open) highlight(section);
+    else if (links[sections.indexOf(section)].hasAttribute('aria-current')) highlight(null);
+  }));
+  window.addEventListener('hashchange', () => reveal(location.hash));
+  if (location.hash) reveal(location.hash);
+  else highlight(sections[0]);
+
+  let collapsed = [];
+  window.addEventListener('beforeprint', () => {
+    collapsed = sections.filter(section => !section.open);
+    collapsed.forEach(section => {section.open = true;});
+  });
+  window.addEventListener('afterprint', () => {
+    collapsed.forEach(section => {section.open = false;});
+  });
+})();
